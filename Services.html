@@ -861,21 +861,20 @@
         </div>
     </footer>
 
-    <!-- New Patient Chatbot Modal -->
+    <!-- New Patient Modal -->
     <div id="newPatientModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:9999; align-items:center; justify-content:center; padding:1.5rem;">
         <div style="background:var(--white); border-radius:var(--radius-xl); padding:2.5rem; max-width:480px; width:100%; text-align:center; box-shadow:var(--shadow-strong); position:relative;">
-            <button onclick="document.getElementById('newPatientModal').style.display='none'" style="position:absolute; top:1rem; right:1.25rem; background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--text-muted); line-height:1;">×</button>
-            <div style="font-size:3rem; margin-bottom:1rem;">💬</div>
-            <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.75rem; color:var(--primary-deep); margin-bottom:0.75rem;">Chat With Our Assistant</h3>
-            <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1.75rem; font-size:0.95rem;">Our AI assistant can answer your questions and help you get started as a new patient. Just click the chat icon in the bottom-right corner of the screen to begin!</p>
-            <button onclick="document.getElementById('newPatientModal').style.display='none'" class="btn btn--primary" style="width:100%; justify-content:center;">Got it — Open the Chat →</button>
+            <button onclick="document.getElementById('newPatientModal').style.display='none'" aria-label="Close" style="position:absolute; top:1rem; right:1.25rem; background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--text-muted); line-height:1;">×</button>
+            <div style="font-size:3rem; margin-bottom:1rem;">📞</div>
+            <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.75rem; color:var(--primary-deep); margin-bottom:0.75rem;">Call Our Admin Assistant</h3>
+            <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:0.5rem; font-size:0.95rem;">Give us a call at <strong>(501) 214-9450</strong> to talk with our admin assistant. They can answer your questions and help you get registered as a new patient.</p>
+            <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1.75rem;">Phone calls only — Mon–Fri, 9:00 AM – 5:00 PM</p>
+            <a href="tel:5012149450" class="btn btn--primary" style="width:100%; justify-content:center; margin-bottom:0.75rem;">Call (501) 214-9450 →</a>
+            <button onclick="document.getElementById('newPatientModal').style.display='none'" class="btn btn--secondary" style="width:100%; justify-content:center;">Go Back</button>
         </div>
     </div>
 
     <script src="main.js"></script>
-    <script src="https://clients.doctorconnect.net/aria/widget/aria-widget-v5/widget-embed.js"
-            data-client-id="7491E9CD-B1"
-            data-assistant-id="agent_9101kkfeh9w4fwbvhtevc7rwrte4"></script>
     <script>
         function toggleFaq(btn) {
             const answer = btn.nextElementSibling;
